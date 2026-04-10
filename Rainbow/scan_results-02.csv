@@ -1,0 +1,10 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+94:98:69:19:47:48, 2025-12-26 22:44:42, 2025-12-26 22:44:53,  3, 270, WPA2, CCMP TKIP, PSK, -80,       16,       25,   0.  0.  0.  0,   7, PTCL-BB, 
+28:9E:97:22:3C:2C, 2025-12-26 22:44:43, 2025-12-26 22:44:54, 10, 130, WPA2 WPA, CCMP TKIP, PSK, -47,       23,        0,   0.  0.  0.  0,  16, Airtouch pbb 060, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+9A:48:E6:06:6B:35, 2025-12-26 22:44:42, 2025-12-26 22:44:53,  -1,       23, 94:98:69:19:47:48,
+7E:CA:26:96:20:0F, 2025-12-26 22:44:46, 2025-12-26 22:44:46,  -1,        1, 94:98:69:19:47:48,
+6A:B3:97:E8:22:78, 2025-12-26 22:44:46, 2025-12-26 22:44:46,  -1,        1, 94:98:69:19:47:48,
+
